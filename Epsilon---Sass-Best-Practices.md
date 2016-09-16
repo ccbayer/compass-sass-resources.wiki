@@ -1,4 +1,4 @@
-This best practice document was authored by Colin Bayer and Greg Macchi for Epsilon.
+_This best practice document was authored by Colin Bayer and Greg Macchi for Epsilon._
 
 This is an outline of the standardized best practices for CSS pre-processor Sass/Scss that we use in all code developed and maintained by the front-end team.
 # Goal
